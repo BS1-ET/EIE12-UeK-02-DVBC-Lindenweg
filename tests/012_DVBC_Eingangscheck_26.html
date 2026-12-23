@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eingangscheck: Was weißt du noch? – DVB-C · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Service-Mappe</a><span>Kabelanschluss DVB-C · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Eingangscheck</span></div>
+<h1>Eingangscheck: Was weißt du noch?</h1>
+<p class="intro">Ohne Note, nur für dich. Das Ergebnis zeigt dir, welchen Lernweg du heute wählen solltest.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Kabelanschluss DVB-C · Eingangscheck · vor LS 1</span><span>012_DVBC_Eingangscheck_26</span></footer>
+</main>
+<script>window.TEST={"id": "012_DVBC_Eingangscheck_26", "ls": 0, "kurz": "Eingangscheck", "weg": true, "fragen": [{"t": "num", "k": "IA3", "q": "Am Verstärkerausgang liegen 86 dBµV. Kabel, Verteiler und Dose dämpfen zusammen 21 dB. Welcher Pegel liegt an der Dose?", "u": "dBµV · ganze Zahl", "a": 65, "tol": 0, "e": "86 − 21 = 65 dBµV"}, {"t": "num", "k": "IA3", "q": "Ein Kabel dämpft mit 16 dB je 100 m. Wie groß ist die Dämpfung bei 35 m?", "u": "dB · 2 Nachkommastellen", "a": 5.6, "tol": 0.011, "e": "a = 35 · 16 dB : 100 = 5,60 dB"}, {"t": "sc", "k": "IA2", "q": "Was sagt der MER-Wert aus?", "o": ["wie sauber das Signal ist", "wie lang das Kabel ist", "wie viele Sender es gibt", "wie laut der Ton ist"], "a": 0, "e": "Je größer der MER-Wert, desto sauberer das digitale Signal."}, {"t": "sc", "k": "IA2", "q": "Was unterscheidet eine Durchgangsdose von einer Enddose?", "o": ["Sie hat einen Ausgang für die nächste Dose.", "Sie hat ein eigenes Netzteil.", "Sie passt nur für Satellitenempfang.", "Sie hat keinen Eingang."], "a": 0, "e": "Durchgangsdosen geben das Signal weiter, Enddosen sitzen am Ende der Leitung."}, {"t": "sc", "k": "IA1", "q": "Wofür steht die Abkürzung HÜP?", "o": ["Hausübergabepunkt", "Hauptübertragungspegel", "Hochfrequenz-Überspannungsschutz", "Hausüberwachungsplan"], "a": 0, "e": "Am Hausübergabepunkt endet das Netz des Kabelbetreibers."}, {"t": "sc", "k": "IA2", "q": "Welche Frequenzen dämpft ein Koaxialkabel stärker?", "o": ["hohe Frequenzen", "niedrige Frequenzen", "alle gleich", "nur 50 Hz"], "a": 0, "e": "Die Kabeldämpfung steigt mit der Frequenz."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

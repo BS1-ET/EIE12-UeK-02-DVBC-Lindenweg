@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 1: Was stimmt im Hausnetz nicht? – DVB-C · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Service-Mappe</a><span>Kabelanschluss DVB-C · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 1</span></div>
+<h1>Test LS 1: Was stimmt im Hausnetz nicht?</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Kabelanschluss DVB-C · Test 1 · zu LS 1</span><span>026_DVBC_Test1_26</span></footer>
+</main>
+<script>window.TEST={"id": "026_DVBC_Test1_26", "ls": 1, "kurz": "Test 1", "weg": false, "fragen": [{"t": "sc", "k": "IA1", "q": "Welche Richtung hat der Rückweg?", "o": ["von der Wohnung zum Netz", "vom Netz zur Wohnung", "vom Verstärker zum Fernseher", "von Dose zu Dose"], "a": 0, "e": "Im Rückweg sendet der Kabelrouter, z. B. bei Uploads."}, {"t": "sc", "k": "IA1", "q": "Welcher Frequenzbereich ist für den Rückweg üblich?", "o": ["5 bis 65 MHz", "85 bis 1 006 MHz", "950 bis 2 150 MHz", "10,70 bis 12,75 GHz"], "a": 0, "e": "85 bis 1 006 MHz ist der Vorweg. Neue Netze nutzen für den Rückweg teilweise mehr, z. B. bis 204 MHz."}, {"t": "num", "k": "IA3", "q": "Kanäle liegen lückenlos von 602 MHz bis 794 MHz (Kanalmitten, Abstand 8 MHz). Wie viele sind es?", "u": "Kanäle · ganze Zahl", "a": 25, "tol": 0, "e": "(794 − 602) : 8 + 1 = 25 Kanäle"}, {"t": "num", "k": "IA3", "q": "Symbolrate 5,5 MSymbol/s, 256-QAM. Wie groß ist die Bruttodatenrate?", "u": "Mbit/s · 1 Nachkommastelle", "a": 44.0, "tol": 0.051, "e": "256-QAM trägt 8 Bit je Symbol: 5,5 · 8 = 44,0 Mbit/s"}, {"t": "num", "k": "IA3", "q": "Ein Kabelrouter zeigt −3,5 dBmV an. Wie groß ist der Pegel in dBµV?", "u": "dBµV · 1 Nachkommastelle", "a": 56.5, "tol": 0.051, "e": "−3,5 + 60 = 56,5 dBµV"}, {"t": "sc", "k": "IA3", "q": "256-QAM: Pegel 49 dBµV, MER 28 dB. Wie bewertest du das?", "o": ["Beide Werte sind zu klein.", "Beide Werte sind in Ordnung.", "Der Pegel passt, die MER ist zu klein.", "Der Pegel ist zu hoch."], "a": 0, "e": "Nötig sind mindestens 54 dBµV und 32 dB MER."}, {"t": "sc", "k": "IB2", "q": "In einem Baumnetz läuft im EG alles, ab dem 1. OG fehlt das Signal. Wo suchst du zuerst?", "o": ["zwischen der Dose im EG und der Dose im 1. OG", "am HÜP", "am Fernseher im EG", "beim Netzbetreiber"], "a": 0, "e": "Der Fehler liegt meist zwischen der letzten guten und der ersten schlechten Dose."}, {"t": "sc", "k": "IA2", "q": "Warum kann ein schlecht geschirmtes Kabel in einer Wohnung das Internet aller Nachbarn stören?", "o": ["Störungen laufen im Rückweg mit den Signalen aller Wohnungen zusammen.", "Es verbraucht das Datenvolumen der Nachbarn.", "Es senkt die Netzspannung im Haus.", "Es schaltet den HÜP ab."], "a": 0, "e": "Im Rückweg addieren sich die Störungen aus allen Wohnungen."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

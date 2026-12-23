@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 3: Pegelplan und Verstärker – DVB-C · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Service-Mappe</a><span>Kabelanschluss DVB-C · UeK LF 11 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 3</span></div>
+<h1>Test LS 3: Pegelplan und Verstärker</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 11 · Kabelanschluss DVB-C · Test 3 · zu LS 3</span><span>046_DVBC_Test3_26</span></footer>
+</main>
+<script>window.TEST={"id": "046_DVBC_Test3_26", "ls": 3, "kurz": "Test 3", "weg": false, "fragen": [{"t": "num", "k": "IA3", "q": "HÜP 71 dBµV, Leitungen zusammen 4,20 dB, Verteiler 9 dB, Dose 10 dB, kein Verstärker. Welcher Pegel liegt an der Dose?", "u": "dBµV · 2 Nachkommastellen", "a": 47.8, "tol": 0.011, "e": "71 − 4,20 − 9 − 10 = 47,80 dBµV"}, {"t": "num", "k": "IA3", "q": "An einer Dose kommen ohne Verstärker 46,5 dBµV an. Ziel sind 65 dBµV. Wie viel Verstärkung fehlt?", "u": "dB · 1 Nachkommastelle", "a": 18.5, "tol": 0.051, "e": "65 − 46,5 = 18,5 dB"}, {"t": "num", "k": "IB2", "q": "Der Verstärker hat 34 dB Grundverstärkung. Gebraucht werden 22 dB. Welche Dämpfung stellst du ein?", "u": "dB · ganze Zahl", "a": 12, "tol": 0, "e": "34 − 22 = 12 dB"}, {"t": "sc", "k": "IA2", "q": "Was macht die Entzerrung?", "o": ["Sie senkt niedrige Frequenzen stärker als hohe.", "Sie senkt alle Frequenzen gleich.", "Sie schaltet den Rückweg ab.", "Sie erhöht die Netzspannung."], "a": 0, "e": "So gleicht sie aus, dass das Kabel hohe Frequenzen stärker dämpft."}, {"t": "num", "k": "IA3", "q": "330 MHz: 71,4 dBµV, 834 MHz: 63,9 dBµV. Wie groß ist die Schräglage?", "u": "dB · 1 Nachkommastelle", "a": 7.5, "tol": 0.051, "e": "71,4 − 63,9 = 7,5 dB"}, {"t": "sc", "k": "IA2", "q": "Woran erkennst du einen übersteuerten Verstärker?", "o": ["Pegel hoch, MER schlecht", "Pegel niedrig, MER gut", "kein Signal am HÜP", "Pegel und MER sind gut"], "a": 0, "e": "Der Verstärker erzeugt selbst Störungen. Mehr Verstärkung macht es schlimmer."}, {"t": "num", "k": "IA3", "q": "Rückweg: Router 104 dBµV, Dose 8 dB, Leitung 1 dB, Verteiler 9 dB, Verstärkung 18 dB, Dämpfung 3 dB. Welcher Pegel kommt am HÜP an?", "u": "dBµV · ganze Zahl", "a": 101, "tol": 0, "e": "104 − 8 − 1 − 9 + 18 − 3 = 101 dBµV"}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>
